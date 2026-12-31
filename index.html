@@ -143,6 +143,8 @@ ul.checks{padding:0}
 .preview .note{font-size:13.5px;color:var(--muted)}
 .copied{font-weight:800;color:var(--primary);min-height:24px}
 
+.preview .btn{width:100%}
+.wa-number{font-weight:800;color:var(--primary);white-space:nowrap}
 footer{background:#060503;color:var(--muted);padding:36px 0;margin-top:20px;border-top:1px solid rgba(217,180,74,.3)}
 .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
 footer .logo{color:var(--ink)}
@@ -308,7 +310,7 @@ h2 em{background:linear-gradient(100deg,#a87f1f,#f7e08b 35%,#d9b44a 55%,#fff3c4 
       <h2>Cara order, <em>gampang.</em></h2>
       <p class="sub">Tidak perlu paham teknis. Kamu kirim bahan, LapakBangR yang kerjakan.</p>
       <div class="steps">
-        <div class="step"><div class="num">1</div><h3>Isi form &amp; pilih layanan</h3><p>Isi form order di bawah, lalu kirim pesannya. Ceritakan kebutuhan usahamu.</p></div>
+        <div class="step"><div class="num">1</div><h3>Isi form &amp; pilih layanan</h3><p>Isi form order di bawah, lalu kirim lewat WhatsApp. Ceritakan kebutuhan usahamu.</p></div>
         <div class="step"><div class="num">2</div><h3>Kirim bahan</h3><p>Foto produk, nama usaha, menu, dan harga. Belum punya foto bagus? Bisa dibantu edit.</p></div>
         <div class="step"><div class="num">3</div><h3>Terima hasil</h3><p>Hasil dikirim siap pakai. Ada yang kurang pas, sampaikan saja untuk diperbaiki.</p></div>
       </div>
@@ -349,7 +351,7 @@ h2 em{background:linear-gradient(100deg,#a87f1f,#f7e08b 35%,#d9b44a 55%,#fff3c4 
       <div class="order">
         <div>
           <h2>Order <em>sekarang</em></h2>
-          <p class="sub" style="margin-bottom:22px">Isi singkat saja. Pesan ordermu langsung tersusun rapi di samping, tinggal disalin dan dikirim ke LapakBangR.</p>
+          <p class="sub" style="margin-bottom:22px">Isi singkat saja. Pesan ordermu langsung tersusun rapi di samping, tinggal kirim lewat WhatsApp ke 0887-0461-0944.</p>
           <label for="fNama">Nama kamu / nama usaha</label>
           <input id="fNama" type="text" placeholder="Contoh: Warung Bu Sari" autocomplete="name">
           <label for="fLayanan">Layanan yang dibutuhkan</label>
@@ -360,9 +362,10 @@ h2 em{background:linear-gradient(100deg,#a87f1f,#f7e08b 35%,#d9b44a 55%,#fff3c4 
         <div class="preview">
           <h3>Pesan order kamu</h3>
           <pre id="pesanPreview"></pre>
-          <button class="btn" id="btnSalin" type="button">Salin Pesan Order</button>
+          <a class="btn" id="btnWA" href="https://wa.me/6288704610944" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+          <button class="btn ghost" id="btnSalin" type="button">Salin Pesan Order</button>
           <div class="copied" id="salinStatus" role="status"></div>
-          <p class="note">Setelah disalin, tempel pesan ini di chat WhatsApp LapakBangR. Nomor WhatsApp resmi dipasang di tombol kontak saat lapak ini diterbitkan.</p>
+          <p class="note">Tombol di atas membuka WhatsApp LapakBangR di nomor <a class="wa-number" href="https://wa.me/6288704610944" target="_blank" rel="noopener">0887-0461-0944</a> dengan pesan order yang sudah terisi. Tinggal tekan kirim.</p>
         </div>
       </div>
     </div>
@@ -374,14 +377,15 @@ h2 em{background:linear-gradient(100deg,#a87f1f,#f7e08b 35%,#d9b44a 55%,#fff3c4 
     <div>
       <div class="logo">Lapak<span style="color:var(--orange)">BangR</span></div>
       <p>Jasa desain, caption, dan website UMKM · Tangerang</p>
+      <p>WhatsApp: <a class="wa-number" href="https://wa.me/6288704610944" target="_blank" rel="noopener">0887-0461-0944</a></p>
     </div>
     <p>Harga bawah pasaran, hasil rapi, siap jualan.</p>
   </div>
 </footer>
 
-<a class="wa-float" href="#order" aria-label="Isi form order">
+<a class="wa-float" href="https://wa.me/6288704610944?text=Halo%20LapakBangR%2C%20saya%20mau%20tanya%20jasa." target="_blank" rel="noopener" aria-label="Chat WhatsApp LapakBangR 0887-0461-0944">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
-  Form Order
+  Chat WhatsApp
 </a>
 
 <script>
@@ -422,6 +426,7 @@ function updatePreview(){
   lines.push("Kebutuhan: " + (detail || "-"));
   lines.push("Ditunggu info harga dan waktu pengerjaannya ya. Terima kasih.");
   document.getElementById("pesanPreview").textContent = lines.join("\n");
+  document.getElementById("btnWA").href = "https://wa.me/6288704610944?text=" + encodeURIComponent(lines.join("\n"));
 }
 ["fNama","fDetail"].forEach(function(id){
   document.getElementById(id).addEventListener("input", updatePreview);
