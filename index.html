@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="LapakBangR — edit video, paket konten, dan website UMKM Rp300 ribu dari Tangerang. Simple, rapi, harga bawah pasaran.">
+<meta name="description" content="LapakBangR Tangerang — toko online admin & ERP kecil UMKM mulai Rp1,5 juta, animasi faceless, website UMKM Rp300 ribu, paket konten, edit video, video AI makanan, bot Telegram order. Harga bawah pasaran, online seluruh Indonesia.">
 <link rel="icon" href="data:,">
-<title>LapakBangR — Edit Video, Paket Konten & Website UMKM</title>
+<title>LapakBangR — Toko Online, ERP Kecil, Animasi & Website UMKM</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -186,6 +186,19 @@ section{padding:112px 0}
 .poster-row img{width:100%;height:200px;object-fit:cover;object-position:top;border:1px solid var(--line);outline:1px solid rgba(201,168,106,.18);outline-offset:6px}
 .poster-row figcaption{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:16px}
 
+/* contoh teks nilai gede */
+.contoh-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-bottom:20px}
+.contoh-card{border:1px solid var(--gold-dim);padding:34px 32px;background:linear-gradient(180deg,rgba(201,168,106,.06),transparent 55%),var(--bg2)}
+.contoh-card .label{font-size:10.5px}
+.contoh-card h3{font-size:27px;line-height:1.25;margin:14px 0 12px}
+.contoh-card p{color:var(--muted);font-size:15px;line-height:1.85}
+.contoh-card .poin{margin:20px 0 24px}
+.contoh-card .price-line{font-size:21px;margin-bottom:22px}
+.svc-small{padding:24px 14px}
+.svc-small h3{font-size:20px}
+.svc-small .price{font-size:18px}
+@media(max-width:860px){.contoh-grid{grid-template-columns:1fr}.contoh-card{padding:28px 24px}}
+
 /* faq */
 .faq{max-width:740px;margin:auto}
 .faq details{border-bottom:1px solid var(--line)}
@@ -282,14 +295,14 @@ footer p{color:var(--muted);font-size:14px;margin-top:14px;line-height:1.9}
     <p class="label">Jasa Digital · Tangerang</p>
     <h1>Usaha kecil,<br>tampilan <em>kelas atas.</em></h1>
     <div class="rule" aria-hidden="true"><i></i></div>
-    <p class="lead">Edit video, paket konten, dan website untuk UMKM. Kamu kirim bahan dari HP, LapakBangR yang rapikan sampai siap jualan.</p>
+    <p class="lead">Toko online, ERP kecil, animasi, website, dan konten untuk UMKM. Kamu kirim bahan dari HP, LapakBangR yang rapikan sampai siap dipakai jualan.</p>
     <div class="cta">
       <a class="btn" href="#order">Isi Form Order</a>
       <a class="btn ghost" href="#contoh">Lihat Contoh</a>
     </div>
     <div class="hero-facts">
+      <div><b>Mulai Rp1,5 juta</b><span>toko online &amp; ERP kecil</span></div>
       <div><b>Rp300 ribu</b><span>website UMKM</span></div>
-      <div><b>Edit video</b><span>TikTok · Reels · Shorts</span></div>
       <div><b>Bawah pasaran</b><span>harga jujur, hasil rapi</span></div>
     </div>
   </div>
@@ -300,11 +313,11 @@ footer p{color:var(--muted);font-size:14px;margin-top:14px;line-height:1.9}
     <div class="wrap">
       <div class="sec-head">
         <p class="label">Layanan</p>
-        <h2>Yang paling <em>dicari</em> sekarang</h2>
-        <p>Fokus ke jasa bernilai besar: video, konten, dan website. Harga jelas di bawah, tetap bawah pasaran. Basis Tangerang, layanan online untuk seluruh Indonesia. Chat WhatsApp dibalas setiap hari pada jam layanan; pesan malam dibalas pagi berikutnya.</p>
+        <h2>Semua yang dijual, <em>urut prioritas</em></h2>
+        <p>Dari yang paling bernilai buat usaha sampai yang paling kecil. Harga jelas, tetap bawah pasaran dan tidak merusak pasaran. Basis Tangerang, layanan online untuk seluruh Indonesia. Chat WhatsApp dibalas setiap hari pada jam layanan; pesan malam dibalas pagi berikutnya.</p>
       </div>
       <div class="menu-list-services" id="serviceList"></div>
-      <p class="also">Juga tersedia: <b>Caption jualan Rp30 ribu</b> · <b>Admin data</b> · <b>Desain poster</b> — yang kecil-kecil tetap bisa, tanya saja.</p>
+      <p class="also">Belum ketemu yang kamu butuh? <b>Ceritakan kebutuhanmu di form order</b> — kalau bisa dikerjakan, dikabari jujur harga dan waktunya.</p>
     </div>
   </section>
 
@@ -312,7 +325,58 @@ footer p{color:var(--muted);font-size:14px;margin-top:14px;line-height:1.9}
     <div class="wrap">
       <div class="sec-head">
         <p class="label">Contoh Hasil</p>
-        <h2>Tiga <em>layanan utama</em></h2>
+        <h2>Contoh yang <em>sudah jadi</em></h2>
+      </div>
+
+      <div class="contoh-grid">
+        <article class="contoh-card">
+          <p class="label">Toko Online Admin</p>
+          <h3>Etalase, keranjang, checkout, <em>admin pesanan</em></h3>
+          <p>Contohnya sudah jadi: etalase produk, pencarian, keranjang, checkout, kode pesanan, pelacakan, dan login admin untuk kelola pesanan serta produk. Pembayaran manual transfer, e-wallet, atau COD — bukan pembayaran otomatis.</p>
+          <ul class="poin"><li>Cocok buat toko yang mau punya lapak sendiri</li><li>Admin bisa tambah dan ubah produk sendiri</li></ul>
+          <p class="price-line">Mulai Rp1,5 juta <small>· nego sesuai kebutuhan</small></p>
+          <button class="btn ghost" type="button" data-pick="tokoonline">Pilih Toko Online</button>
+        </article>
+        <article class="contoh-card">
+          <p class="label">ERP Kecil UMKM</p>
+          <h3>Kasir, stok, buku kas, <em>laporan rapi</em></h3>
+          <p>Contohnya sudah jadi dan teruji: kasir dengan struk, stok berkurang otomatis, peringatan stok menipis, buku kas, laporan laba rugi, dan produk terlaris. Ini ERP kecil untuk UMKM, bukan ERP perusahaan besar.</p>
+          <ul class="poin"><li>Catatan usaha tidak lagi tercecer di buku</li><li>Stok dan kas kelihatan setiap hari</li></ul>
+          <p class="price-line">Mulai Rp1,5 juta <small>· nego sesuai kebutuhan</small></p>
+          <button class="btn ghost" type="button" data-pick="erp">Pilih ERP Kecil</button>
+        </article>
+        <article class="contoh-card">
+          <p class="label">Animasi Faceless</p>
+          <h3>Cerita bergerak, <em>tanpa tampil wajah</em></h3>
+          <p>Episode animasi pendek dengan karakter bergerak, kamera hidup, suara, dan subtitle rapi. Cocok buat cerita usaha, edukasi, dan konten channel. Contoh episode menyusul, jadi belum ada klaim apa-apa di sini.</p>
+          <ul class="poin"><li>Naskah, gerakan, suara, subtitle sekalian</li><li>Tanpa harus tampil di kamera</li></ul>
+          <p class="price-line">Mulai Rp500 ribu <small>· per episode pendek</small></p>
+          <button class="btn ghost" type="button" data-pick="animasi">Pilih Animasi</button>
+        </article>
+        <article class="contoh-card">
+          <p class="label">Bot Telegram Order</p>
+          <h3>Pelanggan pesan sendiri, <em>order masuk rapi</em></h3>
+          <p>Simulasi contohnya sudah jadi: katalog, keranjang, checkout nama dan alamat, ringkasan order, dan kotak masuk admin. Pembayaran manual, bukan otomatis.</p>
+          <ul class="poin"><li>Order tidak lagi tercecer di chat</li><li>Katalog dan harga tampil jelas</li></ul>
+          <p class="price-line">Mulai Rp500 ribu <small>· pembayaran manual</small></p>
+          <button class="btn ghost" type="button" data-pick="bottelegram">Pilih Bot Telegram</button>
+        </article>
+        <article class="contoh-card">
+          <p class="label">Video AI Makanan</p>
+          <h3>Menu tampil <em>bikin lapar</em></h3>
+          <p>Video pendek cinematic dari foto atau nama menu: uap naik, sambal mengkilap, minuman segar. Contoh nasi ayam dan bakso es teh sudah jadi. Buat etalase dan status jualan.</p>
+          <ul class="poin"><li>10 detik, vertikal, siap posting</li><li>Tidak perlu shooting ulang</li></ul>
+          <p class="price-line">Mulai Rp100 ribu <small>· per 10 detik</small></p>
+          <button class="btn ghost" type="button" data-pick="videoai">Pilih Video AI</button>
+        </article>
+        <article class="contoh-card">
+          <p class="label">Website &amp; Konten</p>
+          <h3>Yang utama tetap <em>di bawah ini</em></h3>
+          <p>Website UMKM satu halaman, paket konten, dan edit video contohnya bisa kamu coba langsung di bagian berikutnya. Harga dan isinya jelas, tidak ada janji viral atau laris.</p>
+          <ul class="poin"><li>Website UMKM Rp300 ribu</li><li>Paket konten mulai Rp250 ribu · Edit video mulai Rp100 ribu</li></ul>
+          <p class="price-line">Mulai Rp100 ribu <small>· sesuai layanan</small></p>
+          <button class="btn ghost" type="button" data-pick="website">Pilih Website UMKM</button>
+        </article>
       </div>
 
       <!-- 1. EDIT VIDEO -->
@@ -436,12 +500,20 @@ footer p{color:var(--muted);font-size:14px;margin-top:14px;line-height:1.9}
           <p>Harga Rp300 ribu sudah termasuk link gratis yang siap dibagikan. Kalau mau nama sendiri seperti namatoko.com, itu sekitar Rp210–240 ribu per tahun ke penjual domain, atas nama kamu sendiri. LapakBangR bisa bantu pasangkan.</p>
         </details>
         <details>
+          <summary>Toko online dan ERP kecil itu dapat apa?</summary>
+          <p>Toko online: etalase, keranjang, checkout, kode dan pelacakan pesanan, login admin kelola pesanan/produk, pembayaran manual. ERP kecil: kasir, stok otomatis, buku kas, laporan laba rugi. Keduanya contohnya sudah jadi dan bisa dicoba dulu. Bukan pembayaran otomatis dan bukan ERP perusahaan besar.</p>
+        </details>
+        <details>
+          <summary>Animasi dan bot Telegram contohnya ada?</summary>
+          <p>Bot Telegram simulasi contohnya sudah jadi, pembayaran manual. Animasi faceless contoh episodenya menyusul, jadi di web ini belum diklaim apa-apa. Harga mulai Rp500 ribu, detailnya disepakati di WhatsApp.</p>
+        </details>
+        <details>
           <summary>Saya gaptek, bisa order?</summary>
           <p>Bisa. Cukup isi form di bawah dan kirim bahan. Urusan teknis LapakBangR yang kerjakan, kamu terima jadi.</p>
         </details>
         <details>
           <summary>Berapa lama pengerjaannya?</summary>
-          <p>Edit video 1–2 hari, paket konten 2–3 hari, website UMKM 2–4 hari — dihitung setelah bahan lengkap diterima. Kalau antre atau bahan belum lengkap, waktunya dikabari jujur di WhatsApp sebelum mulai.</p>
+          <p>Edit video 1–2 hari, paket konten 2–3 hari, website UMKM 2–4 hari. Toko online, ERP kecil, animasi, dan bot Telegram waktunya disepakati di WhatsApp sesuai kebutuhan. Semua dihitung setelah bahan lengkap diterima; kalau antre, dikabari jujur sebelum mulai.</p>
         </details>
         <details>
           <summary>Bayarnya bagaimana?</summary>
@@ -449,11 +521,11 @@ footer p{color:var(--muted);font-size:14px;margin-top:14px;line-height:1.9}
         </details>
         <details>
           <summary>Revisi berapa kali?</summary>
-          <p>Edit video revisi minor 1x, paket konten revisi minor 1x, website UMKM revisi isi/menu 2x. Revisi minor artinya perbaikan teks, potongan, atau isi — bukan ganti konsep total.</p>
+          <p>Edit video dan paket konten revisi minor 1x, website UMKM revisi isi/menu 2x. Layanan lain revisinya disepakati di WhatsApp sebelum mulai. Revisi minor artinya perbaikan teks, potongan, atau isi — bukan ganti konsep total.</p>
         </details>
         <details>
           <summary>Harga layanannya berapa saja?</summary>
-          <p>Edit video mulai Rp100 ribu, paket konten mulai Rp250 ribu, website UMKM Rp300 ribu, caption jualan Rp30 ribu. Layanan lain ditanyakan lewat form, penawaran disesuaikan kebutuhan dan tetap di bawah pasaran.</p>
+          <p>Toko online admin dan ERP kecil UMKM mulai Rp1,5 juta nego. Animasi faceless mulai Rp500 ribu per episode pendek, bot Telegram order mulai Rp500 ribu. Website UMKM Rp300 ribu, paket konten mulai Rp250 ribu, katalog WhatsApp mulai Rp150 ribu, edit video dan video AI makanan mulai Rp100 ribu, admin data mulai Rp100 ribu, undangan digital mulai Rp99 ribu, foto produk dan script konten mulai Rp75 ribu. Paling kecil desain poster/feed dan caption Rp30 ribu. Semua bawah pasaran, tidak merusak pasaran.</p>
         </details>
       </div>
     </div>
@@ -490,7 +562,7 @@ footer p{color:var(--muted);font-size:14px;margin-top:14px;line-height:1.9}
   <div class="wrap">
     <div class="rule" aria-hidden="true"><i></i></div>
     <div class="logo">Lapak<span>BangR</span></div>
-    <p>Edit video · Paket konten · Website UMKM — Tangerang, online seluruh Indonesia. Chat dibalas setiap hari pada jam layanan.</p>
+    <p>Toko online · ERP kecil · Animasi · Website UMKM · Paket konten · Edit video — Tangerang, online seluruh Indonesia. Chat dibalas setiap hari pada jam layanan.</p>
     <p>WhatsApp <a class="wa-number" href="https://wa.me/6288704610944" target="_blank" rel="noopener">0887-0461-0944</a></p>
   </div>
 </footer>
@@ -502,25 +574,31 @@ footer p{color:var(--muted);font-size:14px;margin-top:14px;line-height:1.9}
 
 <script>
 var services = [
+  {id:"tokoonline", name:"Toko Online Admin", desc:"Etalase, keranjang, checkout, kode pesanan, pelacakan, dan login admin kelola pesanan/produk. Contoh sudah jadi. Pembayaran manual, bukan otomatis.", price:"Mulai Rp1,5 juta", note:"nego sesuai kebutuhan"},
+  {id:"erp", name:"ERP Kecil UMKM", desc:"Kasir, stok otomatis, buku kas, laporan laba rugi, produk terlaris. Contoh sudah jadi. Bukan ERP perusahaan besar.", price:"Mulai Rp1,5 juta", note:"nego sesuai kebutuhan"},
+  {id:"animasi", name:"Animasi Faceless", desc:"Episode animasi pendek: karakter bergerak, kamera hidup, suara, subtitle. Tanpa tampil wajah. Contoh episode menyusul.", price:"Mulai Rp500 ribu", note:"per episode pendek"},
   {id:"website", name:"Website UMKM", desc:"Nama usaha, menu, harga, dan tombol pesan WhatsApp dalam satu link siap dibagikan. Revisi isi/menu 2x.", price:"Rp300 ribu", note:"pasaran mulai Rp400 ribu"},
-  {id:"editvideo", name:"Edit Video", desc:"TikTok, Reels, Shorts. Video mentah dari HP jadi siap upload, bisa tanpa tampil wajah. Revisi minor 1x.", price:"Mulai Rp100 ribu", note:"revisi minor 1x"},
   {id:"paketkonten", name:"Paket Konten", desc:"Script + edit video + caption sekalian. Kamu tinggal rekam bahan mentahnya. Revisi minor 1x.", price:"Mulai Rp250 ribu", note:"revisi minor 1x"},
-  {id:"fotoproduk", name:"Foto Produk AI / Edit Foto", desc:"Foto HP biasa dibuat layak jual: cahaya segar, latar bersih, siap katalog.", price:"Tanya via form", note:"bawah pasaran"},
-  {id:"katalog", name:"Katalog WhatsApp", desc:"Daftar produk dan harga rapi untuk dibagikan, pelanggan tinggal klik untuk pesan.", price:"Tanya via form", note:"bawah pasaran"},
-  {id:"undangan", name:"Undangan Digital", desc:"Undangan nikah, khitan, atau acara usaha dalam bentuk link siap sebar.", price:"Tanya via form", note:"bawah pasaran"},
-  {id:"caption", name:"Caption Jualan", desc:"Caption siap posting untuk produk dan promo, lengkap dengan hashtag.", price:"Rp30 ribu", note:"pasaran Rp30–75 ribu", small:true},
-  {id:"admin", name:"Admin Data", desc:"Rekap penjualan dan rapikan tabel Excel supaya catatan usaha tidak berantakan.", price:"Tanya via form", note:"bawah pasaran", small:true},
-  {id:"poster", name:"Desain Poster / Feed", desc:"Poster promo dan feed Instagram, warna mengikuti brand kamu.", price:"Tanya via form", note:"bawah pasaran", small:true}
+  {id:"editvideo", name:"Edit Video", desc:"TikTok, Reels, Shorts. Video mentah dari HP jadi siap upload, bisa tanpa tampil wajah. Revisi minor 1x.", price:"Mulai Rp100 ribu", note:"revisi minor 1x"},
+  {id:"videoai", name:"Video AI Makanan", desc:"Video cinematic 10 detik dari menu kamu, vertikal siap posting. Contoh nasi ayam dan bakso es teh sudah jadi.", price:"Mulai Rp100 ribu", note:"per 10 detik"},
+  {id:"bottelegram", name:"Bot Telegram Order UMKM", desc:"Katalog, keranjang, checkout, ringkasan order, kotak masuk admin. Simulasi contoh sudah jadi. Pembayaran manual.", price:"Mulai Rp500 ribu", note:"pembayaran manual"},
+  {id:"katalog", name:"Katalog WhatsApp", desc:"Setup katalog WhatsApp Business: daftar produk dan harga rapi, pelanggan tinggal klik untuk pesan.", price:"Mulai Rp150 ribu", note:"setup manual"},
+  {id:"undangan", name:"Undangan Digital", desc:"Undangan nikah, khitan, atau acara usaha dalam bentuk link siap sebar.", price:"Mulai Rp99 ribu", note:"siap sebar"},
+  {id:"fotoproduk", name:"Edit Foto Produk", desc:"Foto HP biasa dibuat layak jual: cahaya segar, latar bersih, siap katalog. Dari foto kamu, bukan shooting.", price:"Mulai Rp75 ribu", note:"dari foto klien"},
+  {id:"script", name:"Script Konten", desc:"Naskah video jualan per detik: hook, isi, ajakan beli. Tinggal rekam.", price:"Mulai Rp75 ribu", note:"siap rekam"},
+  {id:"admin", name:"Admin Data Excel", desc:"Rekap penjualan dan rapikan tabel Excel supaya catatan usaha tidak berantakan.", price:"Mulai Rp100 ribu", note:"rapi dan akurat"},
+  {id:"poster", name:"Desain Poster / Feed", desc:"Poster promo dan feed Instagram, warna mengikuti brand kamu.", price:"Rp30 ribu", note:"paling kecil", small:true},
+  {id:"caption", name:"Caption Jualan", desc:"Caption siap posting untuk produk dan promo, lengkap dengan hashtag.", price:"Rp30 ribu", note:"paling kecil", small:true}
 ];
 
 var list = document.getElementById("serviceList");
 var select = document.getElementById("fLayanan");
-var romawi = ["I","II","III","IV","V","VI"];
+var romawi = ["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV"];
 var idx = 0;
 services.forEach(function(s){
-  if(!s.small){
+  {
     var row = document.createElement("article");
-    row.className = "svc";
+    row.className = "svc" + (s.small ? " svc-small" : "");
     row.innerHTML =
       '<div class="no">' + romawi[idx++] + '.</div>' +
       "<div><h3>" + s.name + "</h3><p>" + s.desc + "</p></div>" +
@@ -529,8 +607,8 @@ services.forEach(function(s){
     list.appendChild(row);
   }
   var opt = document.createElement("option");
-  opt.value = s.name + (s.price.indexOf("Rp") === 0 ? " (" + s.price + ")" : "");
-  opt.textContent = s.name + (s.price.indexOf("Rp") === 0 ? " — " + s.price : "");
+  opt.value = s.name + (s.price.indexOf("Rp") >= 0 ? " (" + s.price + ")" : "");
+  opt.textContent = s.name + (s.price.indexOf("Rp") >= 0 ? " — " + s.price : "");
   opt.dataset.id = s.id;
   select.appendChild(opt);
 });
